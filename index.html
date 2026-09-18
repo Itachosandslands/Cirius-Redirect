@@ -772,7 +772,7 @@
             // Safety net: se por algum motivo o redirect não rolou em 6s, deixa explícito
             safetyTimer = setTimeout(() => {
                 statusTextEl.textContent = 'Aguardando redirecionamento';
-                subtitleEl.textContent = 'O redirecionamento está demorando mais que o esperado. Clique em "Ir agora" para continuar.';
+                subtitleEl.textContent = 'O redirecionamento está demorando mais que o esperado...';
             }, 6000);
         })();
     </script>
